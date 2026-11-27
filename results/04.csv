@@ -1,0 +1,5 @@
+utilization,clients,defaults,default_pct
+80% or higher,7980,2133,26.73
+30% to <80%,7228,1795,24.83
+No positive bill,2598,643,24.75
+Below 30%,12194,2065,16.93

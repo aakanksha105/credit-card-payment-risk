@@ -1,0 +1,9 @@
+rate_rank,utilization,status,clients,defaults,default_pct
+1,30% to <80%,Late,1737,1122,64.59
+2,80% or higher,Late,2141,1204,56.24
+3,Below 30%,Late,1251,644,51.48
+4,No positive bill,Late,1689,459,27.18
+5,No positive bill,Not late,909,184,20.24
+6,80% or higher,Not late,5839,929,15.91
+7,Below 30%,Not late,10943,1421,12.99
+8,30% to <80%,Not late,5491,673,12.26
